@@ -8,10 +8,6 @@
     - level & experience
     - location 
     - private or public account
-  * Leaderboard
-    - overall user rating
-    - location based
-    - period based
   * Chat (after matchmaking) 
     - DMs
     - rating after match & comment 
@@ -35,3 +31,8 @@
     - slot details
     - private 
     - public 
+
+**3.Leaderboard**
+  * overall user rating
+  * location based
+  * period based
