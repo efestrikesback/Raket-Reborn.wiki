@@ -25,7 +25,7 @@
 ## Next steps
 
 **1.Find coach**
-  *coach profili oluşturma 
+  * coach profili oluşturma 
     - coach olarak kaydol DOGRULAMA (belgeler)
     - coach rating age exp hourly rate
 
