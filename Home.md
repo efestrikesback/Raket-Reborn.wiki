@@ -1,7 +1,8 @@
 Welcome to the Raket-Reborn wiki!
 
 ## Project Overview
-**Project Name:** Tennis Matchmaking App  
+**Project Name:** WIP
+**Project Topic:** A Tennis Matchmaking App 
 **Product Owner:** Dilara  
 **Developer:** Efe  
 
