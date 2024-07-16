@@ -9,6 +9,7 @@
     - location 
     - private or public account
   * Leaderboard
+    - overall user rating
     - location based
     - period based
   * Chat (after matchmaking) 
@@ -16,20 +17,21 @@
     - rating after match & comment 
     - add as frequent match
 	
-Court reserve ve bulma 
-	geo location MVP
-	court rating MVP 
-	fiyat belediye ozel vs
-		ozelse kiralama secenegi
-		devletse de rezervasyon?
-	slot yapisi
-		slot ve uygunluk gorme
+**2.Court Reservation**
+  * Location based search 
+  * Court rating 
 
 
 ## Next steps
 
-- Find coach 
+**1.Find coach**
   *coach profili oluşturma 
     - coach olarak kaydol DOGRULAMA (belgeler)
-  *coach rating age exp hourly rate
+    - coach rating age exp hourly rate
 
+
+**2.Court Reservation**
+  * court reservation details
+    - slot details
+    - private 
+    - public 
