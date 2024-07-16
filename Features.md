@@ -1,7 +1,7 @@
 ## Features (MVP)
 
 
-- Matchmaking find an opponent 
+**- Matchmaking find an opponent**
   * kullanıcı bilgileri 
     - cinsiyet yas oyun seviyesi konum 
 	rakip bilgileri MVP
