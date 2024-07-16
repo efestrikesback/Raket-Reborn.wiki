@@ -31,7 +31,8 @@ Court reserve ve bulma
 
 ## Next steps
 
-* Find coach 
-1. coach profili coach olarak kaydol DOGRULAMA
+- Find coach 
+  *coach profili oluşturma 
+    - coach olarak kaydol DOGRULAMA
 2. coach rating age exp hourly rate
 
