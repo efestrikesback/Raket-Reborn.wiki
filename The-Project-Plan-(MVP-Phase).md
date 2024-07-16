@@ -1,4 +1,3 @@
-# Project Plan for MVP Phase
 
 ## 1. Stakeholder Review & First Set of Features
 - Identify and review stakeholders.
