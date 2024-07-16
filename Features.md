@@ -1,13 +1,9 @@
 ## Features (MVP)
 
 
-Find coach 
-	coach profili coach olarak kaydol DOGRULAMA
-	coach rating age exp hourly rate
-
-Matchmaking find an opponent
-	kullanıcı bilgileri MVP
-		cinsiyet yas oyun seviyesi konum 
+- Matchmaking find an opponent 
+  * kullanıcı bilgileri 
+    - cinsiyet yas oyun seviyesi konum 
 	rakip bilgileri MVP
 		priv veya acik hesap
 	leaderboard
@@ -33,6 +29,6 @@ Court reserve ve bulma
 
 - Find coach 
   *coach profili oluşturma 
-    - coach olarak kaydol DOGRULAMA
-2. coach rating age exp hourly rate
+    - coach olarak kaydol DOGRULAMA (belgeler)
+  *coach rating age exp hourly rate
 
