@@ -34,5 +34,5 @@
 
 **3.Leaderboard**
   * overall user rating
-   - location based
-   - period based
+    - location based
+    - period based
