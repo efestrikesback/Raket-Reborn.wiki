@@ -8,10 +8,10 @@
     - level & experience
     - location 
     - private or public account
-   * Leaderboard
+  * Leaderboard
     - location based
     - period based
-   * Chat (after matchmaking) 
+  * Chat (after matchmaking) 
     - DMs
     - rating after match & comment 
     - add as frequent match
