@@ -21,7 +21,7 @@
 ## Next steps
 
 **1.Find coach**
-  * coach profili oluşturma 
+  * coach profile
     - coach verification
     - coach rating age exp hourly rate
 
@@ -34,5 +34,5 @@
 
 **3.Leaderboard**
   * overall user rating
-  * location based
-  * period based
+   - location based
+   - period based
