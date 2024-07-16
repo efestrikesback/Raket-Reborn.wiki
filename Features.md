@@ -1,11 +1,13 @@
-## Features (MVP)
+## FEATURES (MVP)
 
 
-**- Matchmaking find an opponent**
-  * kullanıcı bilgileri 
-    - cinsiyet yas oyun seviyesi konum 
-	rakip bilgileri MVP
-		priv veya acik hesap
+** - Matchmaking find an opponent**
+  * User Information
+    - gender
+    - age 
+    - level & experience
+    - location 
+    - private or public account
 	leaderboard
 		konum bazli 
 		zaman bazli
