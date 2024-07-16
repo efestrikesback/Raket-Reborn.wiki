@@ -1,7 +1,7 @@
 ## FEATURES (MVP)
 
 
-** - Matchmaking find an opponent**
+**- Matchmaking find an opponent**
   * User Information
     - gender
     - age 
