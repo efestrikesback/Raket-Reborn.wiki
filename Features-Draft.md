@@ -1,4 +1,4 @@
-## GENERAL
+# GENERAL
 
 1. Signup / Login Screen
 
